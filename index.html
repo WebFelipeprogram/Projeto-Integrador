@@ -210,7 +210,21 @@
 
     @media(max-width:420px){.brand{display:block}.logo-placeholder:nth-of-type(3){margin-left:0}.menu-toggle{margin-left:0}}
 
-  </style>
+  
+    #class-photo-placeholder {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    #class-photo-placeholder img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 700px;
+      object-fit: contain;
+      border-radius: inherit;
+    }
+</style>
 
   <script src="/\_sdk/e746cd90acb29547.data_sdk.js" type="text/javascript" integrity="sha512-3qg4XrnZ+DHHDqlfl9H5WIpC33Y0S2tniEmR2WjUlfD0LjLsPUhmnfEw6Ya65LbFfP2jz4d/te/E5XB/7dAWew=="></script>
 
@@ -472,9 +486,7 @@
     <h2>Foto da turma</h2>
 
     <div id="class-photo-placeholder" class="photo-placeholder canva-panel">
-
-     <i data-lucide="image"></i> <strong>Espaço reservado para foto da turma</strong> <span>Insira aqui uma imagem do acervo do Canva.</span>
-
+     <img src="./image/foto-turma.jpeg" alt="Foto da turma do Curso Técnico em Recursos Humanos do Senac Bacabal">
     </div>
 
    </section>
